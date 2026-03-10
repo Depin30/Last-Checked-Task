@@ -1,0 +1,120 @@
+
+.edit-container {
+    max-width: 600px;
+    margin: 50px auto;
+    background-color: white;
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.15);
+    border-top: 5px solid #667eea;
+}
+
+/* Judul Halaman */
+body h1 {
+    color: #333;
+    text-align: center;
+    margin-bottom: 30px;
+    font-size: 32px;
+    font-weight: 700;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+/* Form Styling */
+.rubah-form {
+    background-color: #fafafa;
+    padding: 30px;
+    border-radius: 12px;
+    border: 1px solid #e0e0e0;
+}
+
+.rubah-form label {
+    display: block;
+    margin-bottom: 10px;
+    color: #555;
+    font-weight: 600;
+    font-size: 14px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.rubah-form input[type="text"] {
+    width:100%;
+    padding: 14px 18px;
+    margin-bottom: 20px;
+    border: 2px solid #e0e0e0;
+    border-radius: 10px;
+    font-size: 16px;
+    transition: all 0.3s ease;
+    background-color: white;
+}
+
+.rubah-form input[type="text"]:focus {
+    outline: none;
+    border-color: #667eea;
+    box-shadow: 0 0 0 4px rgba(102, 126, 234, 0.1);
+}
+
+.rubah-form input[type="text"]::placeholder {
+    color: #aaa;
+}
+
+/* Input Hidden - Sembunyikan tapi tetap ada */
+.rubah-form input[type="hidden"] {
+    display: none;
+}
+
+/* Tombol Rubah */
+.rubah-form input[type="submit"] {
+    width: 100%;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    border: none;
+    padding: 16px;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    transition: all 0.3s ease;
+    margin-top: 10px;
+}
+
+.rubah-form input[type="submit"]:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 25px rgba(102, 126, 234, 0.4);
+}
+
+.rubah-form input[type="submit"]:active {
+    transform: translateY(-1px);
+}
+
+/* Link Kembali */
+.kembali-link {
+    display: block;
+    text-align: center;
+    margin-top: 20px;
+    color: #667eea;
+    text-decoration: none;
+    font-weight: 600;
+    transition: color 0.3s;
+}
+
+.kembali-link:hover {
+    color: #764ba2;
+    text-decoration: underline;
+}
+/* Responsive */
+@media (max-width: 600px) {
+    .edit-container {
+        margin: 20px;
+        padding: 25px;
+    }
+    
+    .rubah-form {
+        padding: 20px;
+    }
+}
